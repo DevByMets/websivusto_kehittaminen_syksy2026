@@ -1,14 +1,9 @@
-<<<<<<< HEAD
-/* Pitää uusiutua koko style.css eli uusituksia*/
-ul {
-=======
 body {
 	background-color: rgb(238, 238, 238);
 
 }
 
 .navbar {
->>>>>>> feature/UpdateHomePage
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
